@@ -29,7 +29,7 @@ Soldering Kit
 Step 1.) Practice using the soldering iron; successfully solder three components adjacent to each other using the soldering iron and solder wire. 
 
 Step 2.) Start to assemble the robot; begin by connecting the wheels to the motor 
-        https://github.com/kfri223/Sp19-Lab2/blob/master/IMG_4661.JPEG
+       ![](https://github.com/kfri223/Sp19-Lab2/blob/master/IMG_4661.JPEG)
       
 
 Step 3.) Attach the line follower components to the front of the bottom chassis plate
