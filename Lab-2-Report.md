@@ -42,6 +42,7 @@ Step 5.) Attach the power supply to the half breadboard
 Step 6.) Using the wiring chart given, connect the components accordingly
 
 Step 7.) Test our connections using the instructors code
+![](https://github.com/kfri223/Sp19-Lab2/blob/master/IMG_4665.JPEG)
 
 **Test Equipment**
 
