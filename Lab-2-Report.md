@@ -33,6 +33,7 @@ Step 2.) Start to assemble the robot; begin by connecting the wheels to the moto
       
 
 Step 3.) Attach the line follower components to the front of the bottom chassis plate
+![](https://github.com/kfri223/Sp19-Lab2/blob/master/IMG_4662.JPEG)
 
 Step 4.) Assemble the chassis, being sure to secure the battery pack to the bottom place before attaching the top place
 
