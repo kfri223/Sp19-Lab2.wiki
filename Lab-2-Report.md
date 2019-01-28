@@ -1,4 +1,4 @@
-Lab 2- Soldering/Build
+![](https://github.com/kfri223/Sp19-Lab2/blob/master/IMG_4661.JPEG)Lab 2- Soldering/Build
 
 By: Katelyn Rice and Collin O'Donnell
 
